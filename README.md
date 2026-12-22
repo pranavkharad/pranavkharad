@@ -35,8 +35,4 @@ Open to opportunities as an **AI/ML Engineer**, **Python Developer**, **Data Sci
 | **[Student Registration & Academic Management System](https://github.com/pranavkharad/Student-Registration-Academic-Management-System-)** | Web-based platform for managing student registrations, courses, examinations, results, and feedback | Java | [Code](https://github.com/pranavkharad/Student-Registration-Academic-Management-System-) |
 | **[Bank Management System](https://github.com/pranavkharad/Bank_Management_System)** | Java-based banking application implementing core account and transaction workflows | Java | [Code](https://github.com/pranavkharad/Bank_Management_System) |
 
----
 
-### GitHub Overview
-
-![Pranav Kharad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranavkharad&show_icons=true&hide_border=true)

@@ -49,6 +49,8 @@ Open to opportunities as an **AI/ML Engineer**, **Python Developer**, **Data Sci
 ### Certifications & Achievements
 
 - **WePitch 1.0** — First Runner-Up
+- **Data Modeling in Power BI** — Microsoft via Coursera *(Apr 2026 · [Verify: R44T6BIS1GAC](https://www.coursera.org/account/accomplishments/records/R44T6BIS1GAC))*
+- **Deep Learning** — Illinois Tech via Coursera *(Apr 2026 · [Verify: U70CY6MV8BCP](https://www.coursera.org/account/accomplishments/verify/U70CY6MV8BCP))*
 - **Fundamentals of Visualization with Tableau** — University of California, Davis via Coursera *(Sep 26, 2025 · [Verify: 6BUB8PQ6BPN0](https://coursera.org/verify/6BUB8PQ6BPN0))*
 
 ---
